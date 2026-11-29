@@ -1,5 +1,5 @@
 {% set name = "notolog" %}
-{% set version = "1.2.5" %}
+{% set version = "1.2.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/notolog-{{ version }}.tar.gz
-  sha256: 5b010597d9f300a40fccfc60555c2db924d7541c2f02b221f88477ce086134c3
+  sha256: 4c3723199c60b7942bc9a320d4f143861634dd1bab1b3092955cb81827cc97a6
 
 build:
   entry_points:
