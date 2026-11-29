@@ -1,5 +1,5 @@
 {% set name = "notolog" %}
-{% set version = "1.2.5" %}
+{% set version = "1.2.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/notolog-{{ version }}.tar.gz
-  sha256: 5b010597d9f300a40fccfc60555c2db924d7541c2f02b221f88477ce086134c3
+  sha256: 4c3723199c60b7942bc9a320d4f143861634dd1bab1b3092955cb81827cc97a6
 
 build:
   entry_points:
@@ -25,8 +25,8 @@ requirements:
     - python >={{ python_min }},<3.15
     - cryptography >=50.0.2,<51.0.0
     - emoji >=2.16.0,<3.0.0
-    - markdown >=3.11.3,<4.0.0
-    - numpy >=2.4.6,<2.5|>=2.5.4,<3.0.0
+    - markdown >=3.11.4,<4.0.0
+    - numpy >=2.4.6,<2.5|>=2.5.5,<3.0.0
     - packaging >=26.3,<27.0
     - psutil >=7.2.2,<8.0.0
     - pygments >=2.21.0,<3.0.0
@@ -71,7 +71,7 @@ about:
   summary: An open-source Markdown editor with local AI, text-to-speech, and encrypted notes.
   description: |
     Notolog is an open-source, cross-platform Markdown editor built with Python and PySide6, featuring optional AI assistance, local LLMs, text-to-speech, file encryption, and local-first privacy.
-  dev_url: https://github.com/notolog/notolog-editor
+  dev_url: https://github.com/notolog/notolog
   doc_url: https://notolog.app
   license: MIT
   license_family: MIT
@@ -80,4 +80,3 @@ about:
 extra:
   recipe-maintainers:
     - tekkidev
-    - notolog
