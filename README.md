@@ -9,7 +9,7 @@ Package license: MIT
 
 Summary: An open-source Markdown editor with local AI, text-to-speech, and encrypted notes.
 
-Development: https://github.com/notolog/notolog-editor
+Development: https://github.com/notolog/notolog
 
 Documentation: https://notolog.app
 
@@ -194,6 +194,5 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
-* [@notolog](https://github.com/notolog/)
 * [@tekkidev](https://github.com/tekkidev/)
 
