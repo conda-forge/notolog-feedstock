@@ -1,5 +1,5 @@
 {% set name = "notolog" %}
-{% set version = "1.2.6" %}
+{% set version = "1.2.7" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/notolog-{{ version }}.tar.gz
-  sha256: 4c3723199c60b7942bc9a320d4f143861634dd1bab1b3092955cb81827cc97a6
+  sha256: f518ae9ff5e1722b515ae07f68bc46e6e3dd57dbae56c318eae3bfc4f2ba2dd2
 
 build:
   entry_points:
@@ -23,19 +23,18 @@ requirements:
     - poetry-core >=2.5.0,<3.0.0
   run:
     - python >={{ python_min }},<3.15
-    - cryptography >=50.0.2,<51.0.0
+    - cryptography >=51.0.1,<52.0.0
     - emoji >=2.16.0,<3.0.0
-    - markdown >=3.11.4,<4.0.0
+    - markdown >=3.11.5,<4.0.0
     - numpy >=2.4.6,<2.5|>=2.5.5,<3.0.0
-    - packaging >=26.3,<27.0
+    - packaging >=26.4,<27.0
     - psutil >=7.2.2,<8.0.0
-    - pygments >=2.21.0,<3.0.0
-    # Keep the noarch dependency safe on Python 3.11 (PYSIDE-3474).
-    - pyside6 >=6.11.3,<6.12.0
-    - qasync >=0.28.0,<0.29.0
+    - pygments >=2.21.1,<3.0.0
+    - pyside6 >=6.12.1,<6.13.0
+    - qasync >=0.29.1,<0.30.0
     - tomli >=2.5.0,<3.0.0
     - tomli-w >=1.2.0,<2.0.0
-    - llama-cpp-python >=0.3.36,<0.4.0
+    - llama-cpp-python >=0.3.38,<0.4.0
     - python-sounddevice >=0.5.6,<0.6.0
     - curl
     - ca-certificates
